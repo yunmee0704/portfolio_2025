@@ -3,7 +3,7 @@ const careerList = [
     id: 1,
     title: "블루비",
     projectHeadline: "NH농협 오늘농사 앱 유지보수 및 웹접근성 심사대응",
-    period: "2026.01 — 2026.05",
+    period: "2026.07 — 2026.12",
     desc: [
       "Vue.js 가번 얍 개발 UI 유지보수 및 웹접근성 심사대응",
       "기존 컴포넌트 구조 분석 및 화면 UI 개선",
